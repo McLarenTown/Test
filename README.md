@@ -12,10 +12,10 @@ src="https://file.garden/aeWblX8drAn4J6VK/Untitled575_20261226211323.png" width=
 <a href="https://doodleport.straw.page">
 <img src="https://file.garden/aeWblX8drAn4J6VK/Untitled575_20261226211541.png" width="220"></a>
 
-ㅤ
-
 <details closed>
-<details><img src="https://file.garden/aeWblX8drAn4J6VK/Untitled578_20261227013022.png" width="155"></summary>
+<summary>ㅤ<img src="https://file.garden/aeWblX8drAn4J6VK/Untitled578_20261227013022.png" width="145"> </summary>
+  helo
+</details>
 
 <img src="https://file.garden/aeWblX8drAn4J6VK/Untitled578_20261227012500.png" width="250">
 
