@@ -1,33 +1,18 @@
 <div align="center">
   
-<sub> kyun, kyun, kyun! </sub>
+<sub> we</sub>
   
   <img align="left" src="https://file.garden/aeWblX8drAn4J6VK/Lawndo.gif" width="330"> <img 
-src="https://file.garden/aeWblX8drAn4J6VK/Untitled575_20261226211323.png" width="240">
+src="https://file.garden/aeWblX8drAn4J6VK/Untitled575_20261226211323.png" width="275">
 
 <a href="https://mcdoodle.straw.page">
 <img src="https://file.garden/aeWblX8drAn4J6VK/Untitled575_20261226211529.png" width="210"></a>
 ㅤ
 
 <a href="https://doodleport.straw.page">
-<img src="https://file.garden/aeWblX8drAn4J6VK/Untitled575_20261226211541.png" width="220"></a>
+<img src="https://file.garden/aeWblX8drAn4J6VK/Untitled575_20261226211541.png" width="230"></a>
 
-ㅤ
-
-
-</center>
-
-<table width="200" height="200" align="left" border="1" bordercolor="#343943">
-<tr>
-<td align="left" valign="top">
-
-  <img src="https://file.garden/aeWblX8drAn4J6VK/Untitled579_20261227024909.png" width="30"> [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Lora&duration=1&pause=100000&color=FFFFFF&vCenter=true&width=40&height=23&lines=Last)](https://git.io/typing-svg)
-
-</td>
-</tr>
-</table>
-
-</center>
+  <img src="https://file.garden/aeWblX8drAn4J6VK/Untitled579_20261227024909.png" width="30">ㅤ [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Lora&duration=1&pause=100000&color=FFFFFF&vCenter=true&width=57&height=23&lines=Latest)](https://git.io/typing-svg)[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Lora&duration=1&pause=100000&color=3FD622&vCenter=true&width=9&height=23&lines=%E2%8B%86)](https://git.io/typing-svg)[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Lora&duration=1&pause=100000&color=FFFFFF&vCenter=true&width=68&height=23&lines=Update%3A)](https://git.io/typing-svg)
 
 <center>
 
@@ -59,9 +44,8 @@ src="https://file.garden/aeWblX8drAn4J6VK/Untitled575_20261226211323.png" width=
 </table>
 
 </center>
-ㅤ
 
-<div align="center">ㅤ
+ㅤ
 ㅤ
 <img src="https://file.garden/aeWblX8drAn4J6VK/Untitled578_20261227012500.png" width="250">
 
