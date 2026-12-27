@@ -13,7 +13,7 @@ src="https://file.garden/aeWblX8drAn4J6VK/Untitled575_20261226211323.png" width=
 <img src="https://file.garden/aeWblX8drAn4J6VK/Untitled575_20261226211541.png" width="220"></a>
 
 <details closed>
-<summary>ㅤ<img src="https://file.garden/aeWblX8drAn4J6VK/Untitled578_20261227013022.png" width="145"> </summary>
+<summary>ㅤ<img src="https://file.garden/aeWblX8drAn4J6VK/Untitled578_20261227021847.png" width="150"> </summary>
   helo
 </details>
 
