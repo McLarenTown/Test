@@ -14,7 +14,8 @@ src="https://file.garden/aeWblX8drAn4J6VK/Untitled575_20261226211323.png" width=
 
 ㅤ
 
-<img src="https://file.garden/aeWblX8drAn4J6VK/Untitled578_20261227013022.png" width="155"> <details> <img src="https://file.garden/aeWblX8drAn4J6VK/Untitled578_20261227013022.png" width="155"> </details> <details> bu</details>
+<details closed>
+<details><img src="https://file.garden/aeWblX8drAn4J6VK/Untitled578_20261227013022.png" width="155"></summary>
 
 <img src="https://file.garden/aeWblX8drAn4J6VK/Untitled578_20261227012500.png" width="250">
 
