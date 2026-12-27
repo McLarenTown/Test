@@ -22,7 +22,7 @@ src="https://file.garden/aeWblX8drAn4J6VK/Untitled575_20261226211323.png" width=
 
 <details closed>
 <summary>ㅤ<img src="https://file.garden/aeWblX8drAn4J6VK/Untitled578_20261227021847.png" width="150"> </summary>
-  helo
+<img src="https://file.garden/aeWblX8drAn4J6VK/tumblr_68530d1d3c78c12ca8b53bf83f9c87ac_cd270e11_75.gif" width="30">
 </details>
 
 </td>
@@ -43,6 +43,7 @@ src="https://file.garden/aeWblX8drAn4J6VK/Untitled575_20261226211323.png" width=
 </table>
 
 </center>
+ㅤ
 
 <div align="center">ㅤ
 ㅤ
