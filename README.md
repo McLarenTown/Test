@@ -14,16 +14,38 @@ src="https://file.garden/aeWblX8drAn4J6VK/Untitled575_20261226211323.png" width=
 
 ㅤ
 
+<center>
+
+<table width="200" height="100" align="right" border="1" bordercolor="#343943">
+<tr>
+<td align="center" valign="top">
+
 <details closed>
 <summary>ㅤ<img src="https://file.garden/aeWblX8drAn4J6VK/Untitled578_20261227021847.png" width="150"> </summary>
   helo
 </details>
 
+</td>
+</tr>
+</table> </center>
+
+<table width="200" height="200" align="left" border="1" bordercolor="#343943">
+<tr>
+<td align="left" valign="top">
+  
 <details closed>
 <summary>ㅤ<img src="https://file.garden/aeWblX8drAn4J6VK/Untitled578_20261227022259.png" width="150"> </summary>
   helo
 </details>
 
+</td>
+</tr>
+</table>
+
+</center>
+
+<div align="center">ㅤ
+ㅤ
 <img src="https://file.garden/aeWblX8drAn4J6VK/Untitled578_20261227012500.png" width="250">
 
 <img src="https://file.garden/aeWblX8drAn4J6VK/tumblr_d706f537bc333e95cdb46bcde6fd9155_e6eccd61_75.png" width="25">ㅤ $\color{#3FD622}{\text{@𝗥𝟬𝗗𝗥𝗜𝗖𝗞-𝗛𝗘𝗙𝗙𝗟𝗘𝗬}}$ㅤis McLarenTown’s **Oscar Piastri**ㅤㅤ༷𓈒ᥤᩧຼֺּ݄˚ִִ𓇮ᩧ݂
