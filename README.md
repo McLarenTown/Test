@@ -31,7 +31,7 @@ src="https://file.garden/aeWblX8drAn4J6VK/Untitled575_20261226211323.png" width=
 <details closed>
 <summary>ㅤㅤㅤㅤㅤ<img src="https://file.garden/aeWblX8drAn4J6VK/Untitled578_20261227021847.png" width="150">ㅤㅤㅤㅤㅤ</summary>
   
-<img src="https://file.garden/aeWblX8drAn4J6VK/tumblr_68530d1d3c78c12ca8b53bf83f9c87ac_cd270e11_75.gif" width="26">ㅤ𝐖𝐞 𝐚𝐫𝐞 𝐬𝐭𝐫**𝐟𝐢𝐫𝐬𝐭 𝐜𝐨𝐦𝐞, 𝐟𝐢𝐫𝐬𝐭 s𝐞𝐫𝐯𝐞**, oooo
+<img src="https://file.garden/aeWblX8drAn4J6VK/tumblr_68530d1d3c78c12ca8b53bf83f9c87ac_cd270e11_75.gif" width="26">ㅤWe are strictly **𝐅𝐢𝐫𝐬𝐭 𝐂𝐨𝐦𝐞, 𝐅𝐢𝐫𝐬𝐭 𝐒𝐞𝐫𝐯𝐞**, oooo
 </details>
 
 </td>
