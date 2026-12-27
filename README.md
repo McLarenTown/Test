@@ -1,3 +1,4 @@
+<div align="center">
 <img align="left" src="https://file.garden/aeWblX8drAn4J6VK/Lawndo.gif" width="330"> <img 
 src="https://file.garden/aeWblX8drAn4J6VK/Untitled575_20261226211323.png" width="240">
 
@@ -10,6 +11,7 @@ src="https://file.garden/aeWblX8drAn4J6VK/Untitled575_20261226211323.png" width=
 
 ㅤ
 
-<img src="https://file.garden/aeWblX8drAn4J6VK/tumblr_d706f537bc333e95cdb46bcde6fd9155_e6eccd61_75.png" width="25">ㅤ $\color{#3FD622}{\text{@𝗥𝟬𝗗𝗥𝗜𝗖𝗞-𝗛𝗘𝗙𝗙𝗟𝗘𝗬}}ㅤis McLarenTown’s **Oscar Piastri**ㅤᩍ⑅݃ ̫༷ᩚ𓈒ּ֯
+<img src="https://file.garden/aeWblX8drAn4J6VK/tumblr_d706f537bc333e95cdb46bcde6fd9155_e6eccd61_75.png" width="25">ㅤ $\color{#3FD622}{\text{@𝗥𝟬𝗗𝗥𝗜𝗖𝗞-𝗛𝗘𝗙𝗙𝗟𝗘𝗬}}$ㅤis McLarenTown’s **Oscar Piastri**ㅤㅤ༷𓈒ᥤᩧຼֺּ݄˚ִִ𓇮ᩧ݂
+
 
 <img src="https://file.garden/aeWblX8drAn4J6VK/tumblr_97b9e61227b1bed5dee2e0403111e613_0d2890d7_75.gif" width="25">ㅤ $\color{#F8AA2E}{\text{@𝗮𝗻𝘁𝗼𝗻𝗲𝗜𝗜𝗶}}$ㅤis McLarenTown’s **Lando Norris**ㅤㅤ༷𓈒ᥤᩧຼֺּ݄˚ִִ𓇮ᩧ݂
