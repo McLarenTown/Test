@@ -14,15 +14,17 @@ src="https://file.garden/aeWblX8drAn4J6VK/Untitled575_20261226211323.png" width=
 
 ㅤ
 
+<sub> **Scroll** to see more! </sub>ㅤ
+
 <center>
 
-<table width="200" height="100" align="right" border="1" bordercolor="#343943">
+<table width="300" height="200" align="right" border="1" bordercolor="#343943">
 <tr>
-<td align="center" valign="top">
+<td align="left" valign="top">
 
 <details closed>
 <summary>ㅤ<img src="https://file.garden/aeWblX8drAn4J6VK/Untitled578_20261227021847.png" width="150"> </summary>
-<img src="https://file.garden/aeWblX8drAn4J6VK/tumblr_68530d1d3c78c12ca8b53bf83f9c87ac_cd270e11_75.gif" width="30">
+<img src="https://file.garden/aeWblX8drAn4J6VK/tumblr_68530d1d3c78c12ca8b53bf83f9c87ac_cd270e11_75.gif" width="26"> TSTSTSTSYSSHHSNNN
 </details>
 
 </td>
@@ -35,7 +37,8 @@ src="https://file.garden/aeWblX8drAn4J6VK/Untitled575_20261226211323.png" width=
   
 <details closed>
 <summary>ㅤ<img src="https://file.garden/aeWblX8drAn4J6VK/Untitled578_20261227022259.png" width="150"> </summary>
-  helo
+
+<img src="https://file.garden/aeWblX8drAn4J6VK/tumblr_7b6ae9699b65016f2d81d0dfa3734fc0_0b718fef_75.gif" width="26">
 </details>
 
 </td>
