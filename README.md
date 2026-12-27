@@ -14,6 +14,8 @@ src="https://file.garden/aeWblX8drAn4J6VK/Untitled575_20261226211323.png" width=
 
 ㅤ
 
+<img src="https://file.garden/aeWblX8drAn4J6VK/Untitled578_20261227013022.png" width="155"> <details> <img src="https://file.garden/aeWblX8drAn4J6VK/Untitled578_20261227013022.png" width="155"> </details> <details> bu</details>
+
 <img src="https://file.garden/aeWblX8drAn4J6VK/Untitled578_20261227012500.png" width="250">
 
 <img src="https://file.garden/aeWblX8drAn4J6VK/tumblr_d706f537bc333e95cdb46bcde6fd9155_e6eccd61_75.png" width="25">ㅤ $\color{#3FD622}{\text{@𝗥𝟬𝗗𝗥𝗜𝗖𝗞-𝗛𝗘𝗙𝗙𝗟𝗘𝗬}}$ㅤis McLarenTown’s **Oscar Piastri**ㅤㅤ༷𓈒ᥤᩧຼֺּ݄˚ִִ𓇮ᩧ݂
