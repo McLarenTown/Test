@@ -14,7 +14,20 @@ src="https://file.garden/aeWblX8drAn4J6VK/Untitled575_20261226211323.png" width=
 
 ㅤ
 
-<sub> **Scroll** to see more! </sub>ㅤ
+
+</center>
+
+<table width="200" height="200" align="left" border="1" bordercolor="#343943">
+<tr>
+<td align="left" valign="top">
+
+  <img src="https://file.garden/aeWblX8drAn4J6VK/Untitled579_20261227024909.png" width="30"> [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Lora&duration=1&pause=100000&color=FFFFFF&vCenter=true&width=40&height=23&lines=Last)](https://git.io/typing-svg)
+
+</td>
+</tr>
+</table>
+
+</center>
 
 <center>
 
