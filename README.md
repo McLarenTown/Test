@@ -16,7 +16,7 @@ src="https://file.garden/aeWblX8drAn4J6VK/Untitled575_20261226211323.png" width=
 <a href="https://doodleport.straw.page">
 <img src="https://file.garden/aeWblX8drAn4J6VK/Untitled575_20261226211541.png" width="230"></a>
 
-  <img src="https://file.garden/aeWblX8drAn4J6VK/Untitled579_20261227024909.png" width="30">ㅤ [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Lora&duration=1&pause=100000&color=FFFFFF&vCenter=true&width=57&height=23&lines=Latest)](https://git.io/typing-svg)[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Lora&duration=1&pause=100000&color=3FD622&vCenter=true&width=9&height=23&lines=%E2%8B%86)](https://git.io/typing-svg)[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Lora&duration=1&pause=100000&color=FFFFFF&vCenter=true&width=68&height=23&lines=Update%3A)](https://git.io/typing-svg)
+  <img src="https://file.garden/aeWblX8drAn4J6VK/Untitled579_20261227024909.png" width="30">ㅤ [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Lora&duration=1&pause=100000&color=FFFFFF&vCenter=true&width=57&height=23&lines=Latest)](https://git.io/typing-svg)[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Lora&duration=1&pause=100000&color=3FD622&vCenter=true&width=9&height=23&lines=%E2%8B%86)](https://git.io/typing-svg)[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Lora&duration=1&pause=100000&color=FFFFFF&vCenter=true&width=68&height=23&lines=Update%3A)](https://git.io/typing-svg)ㅤㅤ [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Arvo&duration=1&pause=100000&color=FFDBC8&vCenter=true&width=60&height=23&lines=01+%C2%B7+03+)](https://git.io/typing-svg)
 
 <center>
 
