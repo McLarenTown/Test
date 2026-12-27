@@ -1,6 +1,6 @@
 <div align="justify">
   
-$\mathbf{Welcome to our little natural art studio! We are an art project run by a fan community, created purely for fun and inspired by the many nomination pages surrounding Pony Town. You can nominate anyone—even yourself! Just make sure to follow the relevant rules. We will update the list whenever we have some free time; please expect potential delays, and please accept our apologies in advance!}$
+𝐖𝐞𝐥𝐜𝐨𝐦𝐞 𝐭𝐨 𝐨𝐮𝐫 𝐥𝐢𝐭𝐭𝐥𝐞 𝐧𝐚𝐭𝐮𝐫𝐚𝐥 𝐚𝐫𝐭 𝐬𝐭𝐮𝐝𝐢𝐨! 𝐖𝐞 𝐚𝐫𝐞 𝐚𝐧 𝐚𝐫𝐭 𝐩𝐫𝐨𝐣𝐞𝐜𝐭 𝐫𝐮𝐧 𝐛𝐲 𝐚 𝐟𝐚𝐧 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐭𝐲, 𝐜𝐫𝐞𝐚𝐭𝐞𝐝 𝐩𝐮𝐫𝐞𝐥𝐲 𝐟𝐨𝐫 𝐟𝐮𝐧 𝐚𝐧𝐝 𝐢𝐧𝐬𝐩𝐢𝐫𝐞𝐝 𝐛𝐲 𝐭𝐡𝐞 𝐦𝐚𝐧𝐲 𝐧𝐨𝐦𝐢𝐧𝐚𝐭𝐢𝐨𝐧 𝐩𝐚𝐠𝐞𝐬 𝐬𝐮𝐫𝐫𝐨𝐮𝐧𝐝𝐢𝐧𝐠 𝐏𝐨𝐧𝐲 𝐓𝐨𝐰𝐧. 𝐘𝐨𝐮 𝐜𝐚𝐧 𝐧𝐨𝐦𝐢𝐧𝐚𝐭𝐞 𝐚𝐧𝐲𝐨𝐧𝐞—𝐞𝐯𝐞𝐧 𝐲𝐨𝐮𝐫𝐬𝐞𝐥𝐟! 𝐉𝐮𝐬𝐭 𝐦𝐚𝐤𝐞 𝐬𝐮𝐫𝐞 𝐭𝐨 𝐟𝐨𝐥𝐥𝐨𝐰 𝐭𝐡𝐞 𝐫𝐞𝐥𝐞𝐯𝐚𝐧𝐭 𝐫𝐮𝐥𝐞𝐬. 𝐖𝐞 𝐰𝐢𝐥𝐥 𝐮𝐩𝐝𝐚𝐭𝐞 𝐭𝐡𝐞 𝐥𝐢𝐬𝐭 𝐰𝐡𝐞𝐧𝐞𝐯𝐞𝐫 𝐰𝐞 𝐡𝐚𝐯𝐞 𝐬𝐨𝐦𝐞 𝐟𝐫𝐞𝐞 𝐭𝐢𝐦𝐞; 𝐩𝐥𝐞𝐚𝐬𝐞 𝐞𝐱𝐩𝐞𝐜𝐭 𝐩𝐨𝐭𝐞𝐧𝐭𝐢𝐚𝐥 𝐝𝐞𝐥𝐚𝐲𝐬, 𝐚𝐧𝐝 𝐩𝐥𝐞𝐚𝐬𝐞 𝐚𝐜𝐜𝐞𝐩𝐭 𝐨𝐮𝐫 𝐚𝐩𝐨𝐥𝐨𝐠𝐢𝐞𝐬 𝐢𝐧 𝐚𝐝𝐯𝐚𝐧𝐜𝐞
 
 
 <div align="center">
